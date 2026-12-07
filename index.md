@@ -59,13 +59,12 @@ permalink: /
 
 <div class="student-callout">
   <div>
-    <span class="eyebrow">UNDERGRADUATE RESEARCH · JANUARY 2027</span>
-    <h2>Undergraduate research opportunities — Winter 2027</h2>
-    <p lang="ko"><strong>2027년 1월 겨울방학부터 연구에 참여할 학부생을 모집합니다.</strong>
-    모집 인원이 제한되어 중장기 연구 참여 희망자를 우선적으로 고려합니다.
-    관심 있는 학생은 간단한 자기소개와 관심 분야를 이메일로 보내주세요. 지원 전 연구·진로 면담도 환영합니다.</p>
+    <span class="eyebrow">UNDERGRADUATE RESEARCH · YEAR-ROUND</span>
+    <h2>Undergraduate Research Opportunities</h2>
+    <p lang="ko"><strong>학부연구생을 상시 모집합니다.</strong>
+    관심 있는 학생은 간단한 자기소개와 관심 분야를 이메일로 보내주세요. 연구·진로 면담도 환영합니다.</p>
   </div>
-  <a class="btn btn-primary" href="{{ '/join/#winter-2027-internship' | relative_url }}">모집 안내 · Join Us →</a>
+  <a class="btn btn-primary" href="{{ '/join/#research-participation' | relative_url }}">모집 안내 · Join Us →</a>
 </div>
 
 <div class="section-head">
