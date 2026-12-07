@@ -8,25 +8,21 @@ permalink: /join/
 
   <p class="eyebrow">JOIN MAS LAB</p>
 
-  <section class="join-section" id="winter-2027-internship" aria-labelledby="winter-internship-title">
-    <p class="section-kicker">UNDERGRADUATE RESEARCH · JANUARY 2027</p>
-    <h2 id="winter-internship-title">2027년 겨울방학 학부생 연구참여 모집</h2>
+  <section class="join-section" id="research-participation" aria-labelledby="research-participation-title">
+    <p class="section-kicker">RESEARCH PARTICIPATION · YEAR-ROUND</p>
+    <h2 id="research-participation-title">학부연구생 상시 모집 및 석사과정 진학 안내</h2>
     <div lang="ko">
-      <p>MAS Lab에서 <strong>2027년 1월 겨울방학부터 연구에 참여할 학부생</strong>을 모집합니다.
-      연구실의 연구에 관심이 있다면 간단한 자기소개와 관심 분야를 적어
-      <a href="mailto:{{ site.email }}">{{ site.email }}</a>로 연락해 주세요.</p>
-      <p>모집 인원이 제한되어 있어, 방학 중 단기 체험보다는 <strong>중장기적으로 연구에 참여하고 싶은 학생을 우선적으로 고려합니다.</strong>
-      구체적인 참여 기간과 일정은 면담을 통해 함께 논의할 수 있습니다.</p>
-      <p>당장 연구참여를 계획하고 있지 않더라도, 연구실이나 연구·진로에 관해 궁금한 점이 있다면 편하게 면담을 요청해 주세요.</p>
-      <p><strong>참여 조건 안내:</strong> 방학 중 단기 연구참여는 연구 방법을 배우고 실험·분석 과정을 경험하는 교육 중심 활동으로 운영하며, 급여와 숙소는 제공되지 않습니다. 중장기 연구참여의 기간·활동 내용 및 지원 조건은 면담을 통해 별도로 안내합니다.</p>
+      <p><strong>학부연구생 상시 모집:</strong> MAS Lab은 연구에 관심 있는 학부생의 지원을 연중 환영합니다. 간단한 자기소개와 관심 분야를 적어 <a href="mailto:{{ site.email }}">{{ site.email }}</a>로 연락해 주세요. 참여 기간과 일정은 면담을 통해 논의합니다.</p>
+      <p><strong>석사과정 진학:</strong> MAS Lab 석사과정 진학을 희망하는 학생은 진학 전 본 연구실에서의 연구참여를 필수로 합니다. 다만, 객관적으로 증빙할 수 있는 기존 연구 경험이 있는 경우 개별적으로 검토하여 예외를 고려할 수 있습니다.</p>
+      <p><strong>연구참여 지원 조건:</strong> 초기 학부 연구참여는 연구 방법을 배우고 실험·분석 과정을 경험하는 교육 중심 활동으로, 별도의 연구참여 수당(stipend)은 지급되지 않습니다. 장기적으로 연구참여를 이어가는 경우 수당 지급 여부 및 지원 조건을 별도로 재논의합니다.</p>
+      <p>당장 연구참여를 계획하고 있지 않더라도 연구실이나 연구·진로에 관한 면담을 환영합니다.</p>
     </div>
-    <p class="join-ko-text" lang="en">We welcome undergraduate students interested in research participation beginning in January 2027.
-      If interested, please email a brief introduction and your research interests to
-      <a href="mailto:{{ site.email }}">{{ site.email }}</a>.
-      As places are limited, priority will be given to students interested in sustained research participation beyond a short winter placement.
-      The duration and schedule can be discussed at a meeting.
-      Short-term participation during the winter break is intended primarily for learning research methods and gaining hands-on experience; no stipend or accommodation is provided. Terms for longer-term participation will be discussed separately.
-      You are also welcome to get in touch for an informal conversation about our research or your academic interests, even if you are not currently planning to participate in research.</p>
+    <div lang="en">
+      <p><strong>Undergraduate research:</strong> We welcome applications from undergraduate students throughout the year. Please email a brief introduction and your research interests to <a href="mailto:{{ site.email }}">{{ site.email }}</a>. The duration and schedule can be discussed individually.</p>
+      <p><strong>Prospective master's students:</strong> Prior research participation in MAS Lab is required before joining the master's program. Exceptions may be considered on a case-by-case basis for applicants with documented prior research experience.</p>
+      <p><strong>Stipend policy:</strong> Initial undergraduate research participation is learning-oriented and does not include a stipend. For students who continue their research on a long-term basis, stipend eligibility and support arrangements will be revisited individually.</p>
+      <p>Informal conversations about research and academic interests are also welcome.</p>
+    </div>
   </section>
 
   <section class="join-hero">
