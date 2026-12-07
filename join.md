@@ -10,16 +10,16 @@ permalink: /join/
 
   <section class="join-section" id="research-participation" aria-labelledby="research-participation-title">
     <p class="section-kicker">RESEARCH PARTICIPATION · YEAR-ROUND</p>
-    <h2 id="research-participation-title">학부연구생 상시 모집 및 석사과정 진학 안내</h2>
+    <h2 id="research-participation-title">학부연구생 상시 모집 및 대학원 진학 안내</h2>
     <div lang="ko">
       <p><strong>학부연구생 상시 모집:</strong> MAS Lab은 연구에 관심 있는 학부생의 지원을 연중 환영합니다. 간단한 자기소개와 관심 분야를 적어 <a href="mailto:{{ site.email }}">{{ site.email }}</a>로 연락해 주세요. 참여 기간과 일정은 면담을 통해 논의합니다.</p>
-      <p><strong>석사과정 진학:</strong> MAS Lab 석사과정 진학을 희망하는 학생은 진학 전 본 연구실에서의 연구참여를 필수로 합니다. 다만, 객관적으로 증빙할 수 있는 기존 연구 경험이 있는 경우 개별적으로 검토하여 예외를 고려할 수 있습니다.</p>
+      <p><strong>대학원 진학:</strong> MAS Lab 대학원(석사·석박사통합·박사과정) 진학을 희망하는 학생은 진학 전 본 연구실에서의 연구참여를 필수로 합니다. 다만, 객관적으로 증빙할 수 있는 기존 연구 경험이 있는 경우 개별적으로 검토하여 예외를 고려할 수 있습니다. <strong>모집 가능 인원이 제한적인 경우, 석박사통합과정 및 박사과정 지원자를 우선적으로 고려합니다.</strong></p>
       <p><strong>연구참여 지원 조건:</strong> 초기 학부 연구참여는 연구 방법을 배우고 실험·분석 과정을 경험하는 교육 중심 활동으로, 별도의 연구참여 수당(stipend)은 지급되지 않습니다. 장기적으로 연구참여를 이어가는 경우 수당 지급 여부 및 지원 조건을 별도로 재논의합니다.</p>
       <p>당장 연구참여를 계획하고 있지 않더라도 연구실이나 연구·진로에 관한 면담을 환영합니다.</p>
     </div>
     <div lang="en">
       <p><strong>Undergraduate research:</strong> We welcome applications from undergraduate students throughout the year. Please email a brief introduction and your research interests to <a href="mailto:{{ site.email }}">{{ site.email }}</a>. The duration and schedule can be discussed individually.</p>
-      <p><strong>Prospective master's students:</strong> Prior research participation in MAS Lab is required before joining the master's program. Exceptions may be considered on a case-by-case basis for applicants with documented prior research experience.</p>
+      <p><strong>Prospective graduate students:</strong> Prior research participation in MAS Lab is required before joining a graduate program (master's, integrated master's–PhD, or PhD). Exceptions may be considered on a case-by-case basis for applicants with documented prior research experience. <strong>When available positions are limited, priority will be given to applicants to the integrated master's–PhD and PhD programs.</strong></p>
       <p><strong>Stipend policy:</strong> Initial undergraduate research participation is learning-oriented and does not include a stipend. For students who continue their research on a long-term basis, stipend eligibility and support arrangements will be revisited individually.</p>
       <p>Informal conversations about research and academic interests are also welcome.</p>
     </div>
