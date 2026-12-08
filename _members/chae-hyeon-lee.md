@@ -1,6 +1,7 @@
 ---
 name: Chae Hyeon Lee
 role: Incoming Undergraduate Researcher
+photo: /assets/img/people/chae-hyeon-lee.jpg
 affiliation: Mechanical Engineering · Double Major in Electronics Engineering · Kyungpook National University
 order: 5
 status: incoming
