@@ -1,6 +1,7 @@
 ---
 name: Jeongmin Im
 role: Incoming Undergraduate Researcher
+photo: /assets/img/people/jeongmin-im.jpg
 affiliation: School of Computer Science and Engineering · Korea University of Technology and Education (KOREATECH)
 order: 4
 status: incoming
