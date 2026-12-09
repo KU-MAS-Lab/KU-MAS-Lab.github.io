@@ -70,6 +70,7 @@ He received his Ph.D. in Convergence IT Engineering from POSTECH under the super
     <h3>Graduate Courses</h3>
     <ul>
       <li>Medical Imaging System</li>
+      <li>Medical Image Processing</li>
       <li>Artificial Intelligence in Medical Imaging</li>
     </ul>
   </div>
