@@ -10,7 +10,7 @@ permalink: /publications/
   <p class="ko-summary" lang="ko">Peer-reviewed journal publications by Seongwook Choi and collaborators, spanning photoacoustic imaging, ultrasound, radiacoustic imaging, quantitative imaging, AI-enhanced biomedical imaging, and translational applications.</p>
 
 <div class="publication-summary">
-  <div><strong>26</strong><span>Peer-reviewed journal articles</span></div>
+  <div><strong>27</strong><span>Peer-reviewed journal articles</span></div>
   <div><strong>2020–2026</strong><span>Publication span</span></div>
   <div><strong>Multimodal</strong><span>Acoustic · Optical · X-ray · AI</span></div>
 </div>
@@ -18,6 +18,14 @@ permalink: /publications/
 <p class="publication-legend"><sup>§</sup> Equal contribution (co-first author) &nbsp;·&nbsp; <sup>*</sup> Corresponding author(s)</p>
 
 <div class="publication-list" aria-label="Peer-reviewed publications">
+  <article class="publication-item" id="park2026beyond">
+    <div class="publication-number">[27]</div>
+    <div class="publication-content">
+      <div class="publication-title">Beyond conventional optics: advanced optical engineering for photoacoustic microscopy</div>
+      <div class="publication-authors">E. Park, D. Kim, <strong class="pi-author"><u>S. Choi</u></strong>, C. Kim</div>
+      <div class="publication-meta"><em>Review of Opto-Electronics</em>, 1(1), 260006, 2026. <a class="publication-doi" href="https://doi.org/10.29026/roe.2026.260006" target="_blank" rel="noopener">DOI</a></div>
+    </div>
+  </article>
   <article class="publication-item" id="zhang2026selfsupervised">
     <div class="publication-number">[26]</div>
     <div class="publication-content">
