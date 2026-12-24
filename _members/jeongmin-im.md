@@ -13,6 +13,10 @@ award: Best Poster Presentation Award · APCMBE/KOSOMBE 2026
 
 - AI for Photoacoustic and Ultrasound Imaging
 
+## Poster Presentations
+
+- “Dynamic Dual Memory Bank Fusion for Few-Shot Medical Anomaly Detection,” APCMBE/KOSOMBE 2026 (포스터 발표).
+
 ## Honors & Awards
 
 - Best Poster Presentation Award, APCMBE/KOSOMBE 2026
