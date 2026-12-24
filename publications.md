@@ -22,7 +22,7 @@ permalink: /publications/
     <div class="publication-number">[27]</div>
     <div class="publication-content">
       <div class="publication-title">Beyond conventional optics: advanced optical engineering for photoacoustic microscopy</div>
-      <div class="publication-authors">E. Park, D. Kim, <strong class="pi-author"><u>S. Choi</u></strong><sup class="author-mark">*</sup>, C. Kim</div>
+      <div class="publication-authors">E. Park, D. Kim, <strong class="pi-author"><u>S. Choi</u></strong><sup class="author-mark">*</sup>, C. Kim<sup class="author-mark">*</sup></div>
       <div class="publication-meta"><em>Review of Opto-Electronics</em>, 1(1), 260006, 2026. <a class="publication-doi" href="https://doi.org/10.29026/roe.2026.260006" target="_blank" rel="noopener">DOI</a></div>
     </div>
   </article>
