@@ -1,6 +1,7 @@
 ---
 name: Jeihee Won
 role: Undergraduate Researcher
+photo: /assets/img/people/jeihee-won.webp
 affiliation: Media and Creative Writing · Double Major in Biomedical Engineering · Korea University
 research_interests: AI for Photoacoustic and Ultrasound Imaging
 order: 6
