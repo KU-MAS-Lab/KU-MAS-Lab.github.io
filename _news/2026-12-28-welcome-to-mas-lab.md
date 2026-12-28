@@ -3,6 +3,9 @@ title: "Welcome to MAS Lab!"
 date: 2026-12-28 00:00:00 +0900
 display_date: "2026.12.28"
 excerpt: "Hyunsung Ha led our first journal club, and we celebrated with sushi at our first lab dinner."
+image: "/assets/img/news/2026-12-28-mas-lab-first-dinner.jpg"
+image_alt: "Six MAS Lab members gathered around a table of sushi at their first lab dinner."
+image_caption: "Our first MAS Lab dinner after Hyunsung’s journal club presentation."
 ---
 
 A warm welcome to everyone joining **MAS Lab**! We kicked things off today with our first lab meeting. **Hyunsung Ha**, our lab manager, led the discussion with his first journal club presentation.
