@@ -9,9 +9,9 @@ permalink: /people/
 <p class="ko-summary" lang="ko">MAS Lab은 의료영상 기술 개발을 중심으로 영상물리·하드웨어·신호 및 영상처리·AI를 연결합니다. 새로운 영상으로 생체 변화를 정량화하고 초음파 자극·치료 연구에도 도전합니다.</p>
 
 <div class="member-grid">
-{% assign sorted_members = site.members | sort: 'order' %}
+{% assign sorted_members = site.members | where_exp: "member", "member.status != 'incoming'" | sort: 'order' %}
 {% for member in sorted_members %}
-  <a class="member-card{% if member.status == 'incoming' %} incoming-member-card{% endif %}" href="{{ member.url | relative_url }}">
+  <a class="member-card" href="{{ member.url | relative_url }}">
     {% assign card_photo = member.card_photo | default: member.photo %}
     {% if card_photo %}
       <img class="member-avatar" src="{{ card_photo | relative_url }}" alt="{{ member.name }}">
