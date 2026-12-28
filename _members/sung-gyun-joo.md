@@ -1,5 +1,5 @@
 ---
-name: Seonghyun Ju
+name: Sung Gyun Joo
 role: Undergraduate Researcher
 affiliation: School of Health and Environmental Science · Korea University
 order: 6.5
