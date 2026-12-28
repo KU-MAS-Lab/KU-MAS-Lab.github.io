@@ -1,6 +1,6 @@
 ---
 name: Hyunsung Ha
-role: Undergraduate Researcher
+role: Undergraduate Researcher · Lab Manager
 photo: /assets/img/people/hyunsung-ha.jpg
 affiliation: School of Health and Environmental Science · Korea University
 order: 2
